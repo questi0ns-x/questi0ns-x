@@ -23,8 +23,9 @@ const questi0ns = {
   focus    : "Frontend Development & Web Tools",
   stack    : ["React", "Tailwind CSS", "Vite", "JavaScript"],
   projects : [
-    "favicon-generator  →  Convert any image to .ico, 4 sizes packed",
-    "terminal-portfolio →  Interactive terminal-style portfolio",
+    "video-transcript-tool    →  YouTube & TikTok links to Markdown transcripts",
+    "googlesearchconsole-mcp  →  Google Search Console for any AI client",
+    "favicon-generator        →  Any image to a full icon pack",
   ],
   motto    : "Simple tools. Maximum impact.",
 }
@@ -48,8 +49,12 @@ const questi0ns = {
 
 | project | description | link |
 |---|---|---|
-| favicon-generator | Convert any image to production-ready .ico | [live ↗](https://questi0ns-x.github.io/favicon-generator/) |
-| terminal-portfolio | Interactive terminal portfolio | [live ↗](https://questi0ns-x.github.io/terminal-portfolio/) |
+| [video-transcript-tool](https://github.com/questi0ns-x/video-transcript-tool) | Paste YouTube and TikTok links, get timestamped Markdown transcripts | [live ↗](https://questi0ns-x.github.io/video-transcript-tool/) |
+| [favicon-generator](https://github.com/questi0ns-x/favicon-generator) | Turn any image into a full favicon and app icon pack | [live ↗](https://questi0ns-x.github.io/favicon-generator/) |
+| [googlesearchconsole-mcp](https://github.com/questi0ns-x/googlesearchconsole-mcp) | MCP server that connects any AI client to Google Search Console | [code ↗](https://github.com/questi0ns-x/googlesearchconsole-mcp) |
+| [deepseek-export-chat](https://github.com/questi0ns-x/deepseek-export-chat) | Convert a public DeepSeek chat link into Markdown | [live ↗](https://questi0ns-x.github.io/deepseek-export-chat/) |
+| [fivem-scripts](https://github.com/questi0ns-x/fivem-scripts) | Lightweight scripts for FiveM servers | [code ↗](https://github.com/questi0ns-x/fivem-scripts) |
+| [roblox-scripts](https://github.com/questi0ns-x/roblox-scripts) | Collection of Lua scripts for Roblox | [code ↗](https://github.com/questi0ns-x/roblox-scripts) |
 
 </div>
 
