@@ -64,13 +64,6 @@ const questi0ns = {
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=questi0ns-x&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=6e40c9&text_color=c9d1d9&rank_icon=github" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=questi0ns-x&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" />
-
-</div>
-
-<div align="center">
-
 <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=questi0ns-x&theme=midnight-purple&hide_border=true&background=0d1117&stroke=6e40c9&ring=6e40c9&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=6e40c9" />
 
 </div>
